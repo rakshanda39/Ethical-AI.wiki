@@ -45,7 +45,7 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 1️⃣ Click + Code in the top left to add a new code cell.     
 2️⃣ Copy and paste the following code into the new code cell. 
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b9ba-2f64-8011-b888-bff6849b1cf0)      
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76216-a884-800e-9aed-3974186b6332)      
 
 ```python
 import pandas as pd
@@ -76,7 +76,7 @@ print(df)
 1️⃣ Click + Code in the top left to add a new code cell.     
 2️⃣ Copy and paste the following code into the new code cell.
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4ba58-c7c8-8011-9b89-7f5790e04de8)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e762ba-c7c8-800e-b2ee-57214691174f)
 
 ```python
 from sklearn.tree import DecisionTreeClassifier
@@ -130,7 +130,7 @@ except ValueError as e:
 1️⃣ Click + Code in the top left to add a new code cell.     
 2️⃣ Copy and paste the following code into the new code cell.
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4baee-d64c-8011-95f5-ece8cd8f45a0)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7633b-c354-800e-9442-f5e7689972d4)
 
 ```python
 # Create a fair dataset (equal male & female hiring)
