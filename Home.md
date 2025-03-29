@@ -19,7 +19,7 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 
 ## 🖼️ **1. Understanding Ethical AI**
 
-**Ethical AI** means AI that is **fair**, **transparent*, **and does not harm people**. It should treat everyone equally and not **make unfair decisions based on gender, race, or background**.
+**Ethical AI** means AI that is **fair**, **transparent**, **and does not harm people**. It should treat everyone equally and not **make unfair decisions based on gender, race, or background**.
 
 ### 🔍 **Example: AI in Hiring** 👨‍💼👩‍💼
 - A company uses **AI** to **screen job applications**. But the AI was trained on **past hiring data**, where the company mostly hired men.  
