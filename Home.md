@@ -1,4 +1,4 @@
-# 🚀✨ **PC: Ethical AI & Future Trends Workshop*8 🌍🤖
+# 🚀✨ **PC: Ethical AI & Future Trends Workshop**🌍🤖
 
 ## 🎯 **Goal**
 
