@@ -160,7 +160,7 @@ except ValueError as e:
 
 3️⃣ Click Run (▶) and check the output!
 
-✅ Now, AI should treat males and females fairly! 🎉
+✅ Now, AI should treat **males and females fairly!** 🎉
 
 ---
 
@@ -171,7 +171,8 @@ AI **learns from data**, and if the data is **biased**, AI will also be **biased
 ## 🔍 **Example: AI in Facial Recognition**😃📸
 - AI **recognizes faces** based on thousands of photos.  
 - If it is **only trained on photos of white people**, it may **struggle** to recognize **Black or Asian faces.**  
-- This can **cause problems**—for example, **wrongfully identifying** someone in a crime case!  
+- This can **cause problems**—for example, **wrongfully identifying** someone in a crime case! 
+ 
 ✅ **Solution**: Train AI with **diverse** photos of people **from different backgrounds**.
 
 ---
